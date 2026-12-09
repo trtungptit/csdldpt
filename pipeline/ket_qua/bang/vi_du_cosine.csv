@@ -1,0 +1,3 @@
+﻿cap,file_1,file_2,cosine_chua_chuan_hoa,cosine_sau_z_score,euclid_sau_z_score
+Cùng người,M0001.wav,M0002.wav,0.9982,0.643,5.68
+Khác người,M0001.wav,M0422.wav,0.9941,0.0265,11.45

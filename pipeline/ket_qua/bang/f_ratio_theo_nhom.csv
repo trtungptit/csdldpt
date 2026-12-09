@@ -1,0 +1,4 @@
+﻿nhom,so_chieu,f_ratio_trung_binh,f_ratio_cao_nhat,dac_trung_tot_nhat,so_dac_trung_trong_top20
+"Nhóm A: cao độ, thời gian",4,2.128,4.072,pitch_mean,1
+Nhóm B: phổ,6,2.449,4.378,bandwidth_mean,3
+Nhóm C: MFCC,60,1.679,4.083,mfcc_mean_2,16

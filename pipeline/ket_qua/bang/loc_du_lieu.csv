@@ -1,0 +1,12 @@
+﻿buoc,so_luong
+Tất cả clip trong train/dev/test.tsv,295808
+Giới tính ghi là nam,295808
+Được xác nhận đọc đúng (up_votes > down_votes),295808
+Số người nói nam (client_id khác nhau),5705
+Người nói có từ 8 clip trở lên,3736
+Clip bị loại vì ngắn hơn 3 giây sau khi bỏ lặng,1793
+Clip bị loại vì lỗi đọc file,0
+File trong CSDL,1300
+Người nói trong CSDL,260
+"File truy vấn, người đã có trong CSDL",20
+"File truy vấn, người chưa có trong CSDL",20

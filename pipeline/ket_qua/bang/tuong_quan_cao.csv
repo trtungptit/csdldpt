@@ -1,0 +1,16 @@
+﻿dac_trung_1,dac_trung_2,he_so_tuong_quan
+zcr_std,centroid_std,0.977
+zcr_mean,centroid_mean,0.965
+centroid_mean,rolloff_mean,0.963
+rolloff_mean,mfcc_mean_1,-0.918
+centroid_mean,mfcc_mean_1,-0.895
+mfcc_std_1,dmfcc_std_1,0.874
+zcr_mean,rolloff_mean,0.873
+centroid_std,rolloff_std,0.872
+bandwidth_mean,mfcc_mean_1,-0.866
+mfcc_std_2,dmfcc_std_2,0.862
+mfcc_std_19,dmfcc_std_19,0.851
+mfcc_std_20,dmfcc_std_20,0.85
+mfcc_std_5,dmfcc_std_5,0.846
+mfcc_std_15,dmfcc_std_15,0.844
+mfcc_std_18,dmfcc_std_18,0.844

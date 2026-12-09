@@ -1,0 +1,30 @@
+# ---- Dữ liệu âm thanh ----
+clips/
+dataset_v2/
+*.wav
+*.mp3
+*.flac
+
+# ---- Metadata bộ dữ liệu ----
+*.tsv
+
+# ---- Ghi chú nội bộ ----
+goi_y_claude/
+
+# ---- Bản cũ ----
+**/ban_cu_librosa/
+
+# ---- File sinh ra khi chạy ----
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Hệ điều hành / IDE ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

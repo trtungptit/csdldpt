@@ -1,0 +1,8 @@
+﻿bo_dac_trung,top1_dung_nguoi,so_file_cung_nguoi_trong_top5,precision_at_5,recall_4_file_con_lai
+Chỉ nhóm A (4 chiều),0.0613,0.251,0.0501,0.0631
+Chỉ nhóm B (6 chiều),0.0768,0.285,0.0571,0.0732
+Nhóm A + B (10 chiều),0.1691,0.531,0.1061,0.1343
+"Chỉ nhóm C, MFCC (60 chiều)",0.7393,2.229,0.4458,0.5614
+"Đủ 70 chiều, chuẩn hoá z-score, Cosine",0.7448,2.25,0.45,0.5671
+"Đủ 70 chiều, chuẩn hoá z-score, Euclidean",0.7634,2.198,0.4396,0.5539
+"Đủ 70 chiều, KHÔNG chuẩn hoá, Cosine",0.1071,0.321,0.0642,0.0819
